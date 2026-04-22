@@ -35,3 +35,6 @@ Thumbs.db
 preprocess/**/*.npy
 !preprocess/3_csp/csp_filters_W.npy
 preprocess/**/*.keras
+
+# Testy
+backend/test.db
